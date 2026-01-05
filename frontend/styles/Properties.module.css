@@ -1,0 +1,158 @@
+.propertiesPage {
+    padding: 3rem 0;
+    min-height: 80vh;
+}
+
+.pageHeader {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.pageHeader h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.pageHeader p {
+    font-size: 1.125rem;
+    color: var(--text-secondary);
+}
+
+.filtersCard {
+    margin-bottom: 2rem;
+    padding: 1.5rem !important;
+}
+
+.filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.filters .form-group {
+    margin-bottom: 0;
+}
+
+.results {
+    margin-top: 2rem;
+}
+
+.resultCount {
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+}
+
+.noResults {
+    text-align: center;
+    padding: 3rem !important;
+}
+
+.noResults h3 {
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.noResults p {
+    color: var(--text-secondary);
+}
+
+.propertyCard {
+    display: block;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.propertyCard .card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.propertyImage {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.propertyImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.propertyCard:hover .propertyImage img {
+    transform: scale(1.1);
+}
+
+.purposeBadge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background: rgba(37, 99, 235, 0.95) !important;
+    color: white !important;
+    font-weight: 700;
+}
+
+.statusBadge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-weight: 700;
+}
+
+.statusBadge.available {
+    background: rgba(16, 185, 129, 0.95) !important;
+    color: white !important;
+}
+
+.statusBadge.sold,
+.statusBadge.rented {
+    background: rgba(239, 68, 68, 0.95) !important;
+    color: white !important;
+}
+
+.location {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem !important;
+}
+
+.description {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.5;
+    margin-bottom: 1rem !important;
+}
+
+.propertyFooter {
+    margin-top: auto;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-light);
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+}
+
+.price span {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.details {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+@media (max-width: 768px) {
+    .filters {
+        grid-template-columns: 1fr;
+    }
+}
